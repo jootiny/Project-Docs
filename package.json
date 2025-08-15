@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "scripts": {
+    "dev:projectA": "vitepress dev docs/projectA",
+    "dev:projectB": "vitepress dev docs/projectB",
+    "dev:projectC": "vitepress dev docs/projectC",
+    "docs:build": "vitepress build BUAA-OS",
+    "docs:preview": "vitepress preview BUAA-OS"
+  }
+}
